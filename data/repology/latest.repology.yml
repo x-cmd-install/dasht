@@ -123,6 +123,17 @@
     - mail@beyermatthias.de
   licenses:
     - ISC
+- repo: nix_stable_26_11
+  srcname: dasht
+  visiblename: dasht
+  version: 2.4.0
+  origversion: null
+  status: newest
+  summary: Search API docs offline, in terminal or browser
+  maintainers:
+    - mail@beyermatthias.de
+  licenses:
+    - ISC
 - repo: nix_unstable
   srcname: dasht
   visiblename: dasht
